@@ -1,0 +1,6 @@
+caseid,profile_age,profile_gender,profile_educ5,profile_metro,profile_socmedia1_f,profile_socmedia1_i,profile_socmedia1_s,profile_socmedia1_t,weight_pre
+1,35,2,2,1,1,1,1,1,1.28016363
+2,27,2,5,1,1,1,2,2,2.35982066
+3,55,1,4,1,1,2,2,2,1.25708169
+4,33,2,4,1,1,1,1,2,0.60124163
+5,46,2,5,1,1,1,1,1,1.19101679
