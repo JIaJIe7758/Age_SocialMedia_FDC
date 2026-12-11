@@ -1,0 +1,6 @@
+caseid,profile_age,profile_gender,profile_educ5,profile_socmedia1_f,profile_socmedia1_i,profile_socmedia1_s,profile_socmedia1_t,survey_weight,profile_metro,age_group,gender_group,education_group,use_facebook,use_instagram,use_snapchat,use_twitter,metro_area
+1,35,2,2,1,1,1,1,1.28016363,1,30–49,Woman,High school or less,Yes,Yes,Yes,Yes,Metropolitan
+2,27,2,5,1,1,2,2,2.35982066,1,18–29,Woman,Bachelor's degree or higher,Yes,Yes,No,No,Metropolitan
+3,55,1,4,1,2,2,2,1.25708169,1,50–64,Man,Bachelor's degree or higher,Yes,No,No,No,Metropolitan
+4,33,2,4,1,1,1,2,0.60124163,1,30–49,Woman,Bachelor's degree or higher,Yes,Yes,Yes,No,Metropolitan
+5,46,2,5,1,1,1,1,1.19101679,1,30–49,Woman,Bachelor's degree or higher,Yes,Yes,Yes,Yes,Metropolitan

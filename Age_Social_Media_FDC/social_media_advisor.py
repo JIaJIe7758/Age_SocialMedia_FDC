@@ -87,8 +87,13 @@ def load_pew():
     data["education"] = pew["EDUCCAT"].map(education_codes)
     data["metro"] = pew["METRO"].map(metro_codes)
     data["weight"] = pew["WEIGHT"]
+    # people who don't use the internet at all skipped the social media
+    # questions, we count them as "No" (same as in the notebook)
+    offline = pew["EMINUSE"] == 2
     for code, name in pew_platforms.items():
-        data[name] = yes_no(pew[code])
+        answer = yes_no(pew[code])
+        answer[offline & answer.isna()] = 0
+        data[name] = answer
     return data.dropna(subset=["age", "gender", "education", "metro"])
 
 
