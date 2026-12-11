@@ -1,25 +1,23 @@
 # Age_SocialMedia_FDC
 Fundamental Data Science Project
 
-## Setup (once)
+How well does age predict which social media platforms people use? We combine the Pew NPORS 2025
+and ANES 2020-2022 surveys, clean and integrate them, and compare an interpretable model (logistic
+regression) with a black box model (random forest) explained with SHAP.
+
+- Main notebook: `Age_Social_Media_FDC/Age_Social_Media_Analysis.ipynb`
+- Bonus program: `Age_Social_Media_FDC/social_media_advisor.py`
+
+## Quick start
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-## Social media advisor
-
-Asks for your age (and optionally gender, education, area and goal) and shows which
-platforms people like you use.
-
-```bash
-source .venv/bin/activate
 cd Age_Social_Media_FDC
-python3 social_media_advisor.py                                   # asks the questions
-python3 social_media_advisor.py --age 22 --gender woman --goal connect
-python3 social_media_advisor.py --evaluate                        # model AUC per platform
+jupyter notebook Age_Social_Media_Analysis.ipynb      # then Kernel > Restart & Run All
+python3 social_media_advisor.py                       # bonus program
 ```
 
-Goals: `connect`, `news`, `video`, `learn`.
+See `RUNBOOK.md` for the full setup and common problems, and `CODE_WALKTHROUGH.md` for what each
+part of the code does.
