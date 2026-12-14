@@ -1,0 +1,6 @@
+RESPID,AGECAT,GENDER,EDUCCAT,SMUSE_FB,SMUSE_IG,SMUSE_SC,SMUSE_X,survey_weight,METRO,EMINUSE,age_group,gender_group,education_group,use_facebook,use_instagram,use_snapchat,use_twitter,metro_area
+1470,4,2,1,2.0,2.0,2.0,2.0,0.4970381168247493,1,1,65+,Woman,Bachelor's degree or higher,No,No,No,No,Metropolitan
+2374,4,1,2,1.0,1.0,2.0,2.0,0.30708148116018624,1,1,65+,Man,"Postsecondary, below bachelor’s",Yes,Yes,No,No,Metropolitan
+1177,4,2,2,1.0,1.0,2.0,1.0,0.6468503180639644,1,1,65+,Woman,"Postsecondary, below bachelor’s",Yes,Yes,No,Yes,Metropolitan
+15459,2,1,2,2.0,2.0,2.0,2.0,1.3112447745158515,2,1,30–49,Man,"Postsecondary, below bachelor’s",No,No,No,No,Non-metropolitan
+9849,4,1,1,1.0,1.0,1.0,1.0,0.241760653952065,1,1,65+,Man,Bachelor's degree or higher,Yes,Yes,Yes,Yes,Metropolitan

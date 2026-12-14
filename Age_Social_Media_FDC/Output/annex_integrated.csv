@@ -1,0 +1,7 @@
+record_id,survey,respondent_id,age_group,gender_group,education_group,metro_area,survey_weight,use_facebook,use_instagram,use_snapchat,use_twitter,year
+Pew-1470,Pew,1470,65+,Woman,Bachelor's degree or higher,Metropolitan,0.4970381168247493,No,No,No,No,2025
+Pew-2374,Pew,2374,65+,Man,"Postsecondary, below bachelor’s",Metropolitan,0.30708148116018624,Yes,Yes,No,No,2025
+Pew-1177,Pew,1177,65+,Woman,"Postsecondary, below bachelor’s",Metropolitan,0.6468503180639644,Yes,Yes,No,Yes,2025
+ANES-5828,ANES,5828,30–49,Woman,Bachelor's degree or higher,Metropolitan,0.50802012,No,No,No,No,2020
+ANES-5829,ANES,5829,50–64,Woman,Bachelor's degree or higher,Metropolitan,0.74516377,Yes,No,No,No,2020
+ANES-5830,ANES,5830,18–29,Woman,High school or less,Non-metropolitan,0.79591416,Yes,No,Yes,No,2020
